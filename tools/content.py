@@ -225,6 +225,7 @@ def MEDIA_HTML(dated):
 # News box on Home (idea from blogs.ntu.edu.sg/shirleysho, Jonas 15 Nov 2026). Newest first, 3–5 items.
 # (date, html text). Facts taken from the site's own lists (papers, awards, fellowships, keynotes, media).
 NEWS = [("Dec 2026", 'Keynote, 2026 Massey Sustainable Finance Conference, Queenstown, New Zealand: “Sustainable Finance and Beyond: From Investors and Institutions to Real Impact” <a href="/talks/">(talks)</a>'),
+        ("Dec 2026", 'Co-Chair, Financial Management Association (FMA) Asia/Pacific Conference'),
         ("2026", 'New paper in <cite>Nature Climate Change</cite>: <a href="/research/ecological-integrity-avoided-deforestation-ncc-2026/">“Ecological integrity of avoided deforestation projects”</a>'),
         ("2026", 'Became a Fellow of the Asian Bureau of Finance and Economic Research (ABFER)'),
         ("2026", 'Best Paper Award for Capital Markets, Craigs Investment Partners <a href="/awards/">(awards)</a>'),
