@@ -65,7 +65,7 @@ def TEACHING_HTML(dated):
 <p>Graduated PhD students I supervised, with first placements:</p>
 {dated([(y, E(t)) for y, t in phd])}
 <p>Other NBS PhD graduates I have coauthored with: {', '.join(n for n in NBS_COAUTHORS if n not in HIDDEN_COAUTHORS)} and others. Visiting PhD students at NBS I have coauthored with include {', '.join(n for n in VISITING_COAUTHORS if n not in HIDDEN_COAUTHORS)} and others.</p>
-<p>I also serve on thesis committees in finance, economics and computer science at NTU, and as an external PhD thesis examiner for the University of Hong Kong, the Chinese University of Hong Kong (Shenzhen), the University of Sydney, Griffith University, the University of Otago, etc. Prospective PhD students should apply through the <a href="https://www.ntu.edu.sg/business">Nanyang Business School</a> PhD programme in finance.</p></section>
+<p>I also serve on thesis committees in finance, economics and computer science at NTU, and as an external PhD committee member or external PhD thesis examiner for the University of Hong Kong, the Chinese University of Hong Kong (Shenzhen), the University of Sydney, Griffith University, the University of Otago, Massey University, etc. Prospective PhD students should apply through the <a href="https://www.ntu.edu.sg/business">Nanyang Business School</a> PhD programme in finance.</p></section>
 <p>Teaching awards are listed on the <a href="/awards/">Awards</a> page.</p>"""
 
 EDITORIAL = [("2022–", "Associate Editor, <cite>Financial Management</cite>"),  # FM first (Jonas, 15 Nov 2026)
