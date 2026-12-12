@@ -226,10 +226,10 @@ def MEDIA_HTML(dated):
 # (date, html text). Facts taken from the site's own lists (papers, awards, fellowships, keynotes, media).
 NEWS = [("Dec 2026", 'Keynote, 2026 Massey Sustainable Finance Conference, Queenstown, New Zealand: “Sustainable Finance and Beyond: From Investors and Institutions to Real Impact” <a href="/talks/">(talks)</a>'),
         ("Dec 2026", 'Co-Chair, Financial Management Association (FMA) Asia/Pacific Conference'),
-        ("2026", 'New paper in <cite>Nature Climate Change</cite>: <a href="/research/ecological-integrity-avoided-deforestation-ncc-2026/">“Ecological integrity of avoided deforestation projects”</a>'),
-        ("2026", 'Became a Fellow of the Asian Bureau of Finance and Economic Research (ABFER)'),
-        ("2026", 'Best Paper Award for Capital Markets, Craigs Investment Partners <a href="/awards/">(awards)</a>'),
-        ("2026", 'Best Paper Award for Investments, Institute of Finance Professionals New Zealand (INFINZ) <a href="/awards/">(awards)</a>'),
+        ("Oct 2026", 'Became a Fellow of the Asian Bureau of Finance and Economic Research (ABFER)'),
+        ("Jun 2026", 'New paper in <cite>Nature Climate Change</cite>: <a href="/research/ecological-integrity-avoided-deforestation-ncc-2026/">“Ecological integrity of avoided deforestation projects”</a>'),
         ("Apr 2026", 'Invited talk, 2026 HKMA/CEPR Conference on Climate, Capital, and Policy, Hong Kong: “Assessing Ecological Integrity of Avoided Deforestation Projects” <a href="/talks/">(talks)</a>'),
         ("Mar 2026", 'On 8world <cite>Frontline</cite>, on fuel costs for businesses and drivers <a href="/media/">(media)</a>'),
+        ("Feb 2026", 'Best Paper Award for Capital Markets, Craigs Investment Partners <a href="/awards/">(awards)</a>'),
+        ("Feb 2026", 'Best Paper Award for Investments, Institute of Finance Professionals New Zealand (INFINZ) <a href="/awards/">(awards)</a>'),
         ("Jan 2026", 'Keynote, 10th China Accounting and Finance Conference, Hangzhou, China: “Sustainable Finance: ESG and ESG Investing” <a href="/talks/">(talks)</a>')]
