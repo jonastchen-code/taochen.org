@@ -99,7 +99,8 @@ def SERVICE_HTML(dated):
 <p>Recent refereeing for journals including <cite>Review of Financial Studies</cite>, <cite>Management Science</cite>, <cite>The Accounting Review</cite>, <cite>Journal of Financial and Quantitative Analysis</cite>, <cite>Review of Finance</cite>, <cite>Contemporary Accounting Research</cite>, <cite>Research Policy</cite>, <cite>Journal of Public Economics</cite>, <cite>Journal of Development Economics</cite>, <cite>Journal of Corporate Finance</cite>, etc.</p></section>"""
 
 def AWARDS_HTML(dated):
-    research = [("2026", "Best Paper Award for Capital Markets, Craigs Investment Partners"),
+    research = [("2026", "Outstanding Paper Award, the 5th Forum on Open Economy and High-Quality Financial Development and the 10th China Finance PhD Forum"),
+                ("2026", "Best Paper Award for Capital Markets, Craigs Investment Partners"),
                 ("2026", "Best Paper Award for Investments, Institute of Finance Professionals New Zealand (INFINZ)"),
                 ("2025", "Best Paper Award, 15th Financial Markets and Corporate Governance Conference"),
                 ("2024", "Robert C. Witt Award, American Risk and Insurance Association"),
