@@ -14,7 +14,7 @@ GOATCOUNTER = "taochen"  # cookie-free visit and click counts at https://taochen
 E = lambda s: html.escape(str(s), quote=True)
 
 NAV = [("/", "Home"), ("/papers.html", "Research"), ("/teaching/", "Teaching"), ("/service/", "Service"),
-       ("/awards/", "Awards"), ("/talks/", "Keynotes and Seminars"), ("/media/", "Media")]
+       ("/awards/", "Awards & Grants"), ("/talks/", "Keynotes & Seminars"), ("/media/", "Media")]
 
 # ---------- helpers ----------
 SMALL = set("a an and as at but by for from in into nor of on or per the to via vs with".split())
@@ -320,8 +320,8 @@ def dated(rows):
 def build_pages():
     simple("/teaching/", "Teaching", TEACHING_HTML(dated), f"Courses taught by {NAME} at Nanyang Business School, and doctoral advising.")
     simple("/service/", "Service", SERVICE_HTML(dated), f"Editorial, professional and university service of {NAME}.")
-    simple("/awards/", "Awards", AWARDS_HTML(dated), f"Research, teaching and service awards received by {NAME}.")
-    simple("/talks/", "Keynotes and Seminars", TALKS_HTML(dated), f"Keynote speeches and invited seminars given by {NAME}.")
+    simple("/awards/", "Awards & Grants", AWARDS_HTML(dated), f"Research, teaching and service awards, and research grants, received by {NAME}.")
+    simple("/talks/", "Keynotes & Seminars", TALKS_HTML(dated), f"Keynote speeches and invited seminars given by {NAME}.")
     simple("/media/", "Media", MEDIA_HTML(dated), f"Media interviews, commentary and press coverage of research by {NAME}.")
     page("/404.html", "Page not found", '<h1>Page not found</h1><p>The page you asked for does not exist. Try the <a href="/">home page</a> or the <a href="/papers.html">list of research papers</a>.</p>', "Page not found.", index=False)
 
