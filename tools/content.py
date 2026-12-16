@@ -66,7 +66,7 @@ def TEACHING_HTML(dated):
 {dated([(y, E(t)) for y, t in phd])}
 <p>Other NBS PhD graduates I have coauthored with: {', '.join(n for n in NBS_COAUTHORS if n not in HIDDEN_COAUTHORS)} and others. Visiting PhD students at NBS I have coauthored with include {', '.join(n for n in VISITING_COAUTHORS if n not in HIDDEN_COAUTHORS)} and others.</p>
 <p>I also serve on thesis committees in finance, economics and computer science at NTU, and as an external PhD committee member or external PhD thesis examiner for the University of Hong Kong, the Chinese University of Hong Kong (Shenzhen), the University of Sydney, Griffith University, the University of Otago, Massey University, etc. Prospective PhD students should apply through the <a href="https://www.ntu.edu.sg/business">Nanyang Business School</a> PhD programme in finance.</p></section>
-<p>Teaching awards are listed on the <a href="/awards/">Awards</a> page.</p>"""
+<p>Teaching awards are listed on the <a href="/awards/">Awards and Grants</a> page.</p>"""
 
 EDITORIAL = [("2022–", "Associate Editor, <cite>Financial Management</cite>"),  # FM first (Jonas, 15 Nov 2026)
              ("2025–", "Associate Editor, <cite>The British Accounting Review</cite>"),
@@ -129,11 +129,34 @@ def AWARDS_HTML(dated):
                ("2016, 2018, 2024", "Visiting Research Fellowship, Hong Kong Monetary Authority"),
                ("2014", "CUHK Young Scholars Thesis Award, The Chinese University of Hong Kong")]
     service = [("2021", "Excellence in Reviewing Award, International Accounting Section, American Accounting Association")]
+    # Research grants: Jonas's normal CV (Dec 2026), "Research Grants", same wording and order.
+    grants_gov = [("2022–2025", "AI Singapore (AIG3-GV-2021-004, SGD299,904.80)")]
+    grants_acad = [("2023–2030", "Academic Research Fund Tier 3 (SGD45,900,000), Singapore Ministry of Education"),
+                   ("2015–2018", "Academic Research Fund Tier 2 (SGD120,931), Singapore Ministry of Education"),
+                   ("2026–2029", "Academic Research Fund Tier 1 (SGD108,000), Singapore Ministry of Education"),
+                   ("2024–2027", "Academic Research Fund Tier 1 (SGD99,997), Singapore Ministry of Education"),
+                   ("2019–2023", "Academic Research Fund Tier 1 (SGD75,411.68), Singapore Ministry of Education"),
+                   ("2014–2018", "Academic Research Fund Tier 1 (SGD55,000), Singapore Ministry of Education"),
+                   ("2026–2028", "Social Science & Humanities Research (SSHR) 2025 Seed Grant (SGD20,000)"),
+                   ("2022–2024", "Social Science & Humanities Research (SSHR) 2025 Seed Grant (SGD20,000)"),
+                   ("2022–2024", "Social Science & Humanities Research (SSHR) 2025 Seed Grant (SGD20,000)"),
+                   ("2026–2030", "Key Program, National Natural Science Foundation of China (CNY1,610,000)"),
+                   ("2025–2028", "General Program, National Natural Science Foundation of China (CNY400,000)"),
+                   ("2020–2023", "General Program, National Natural Science Foundation of China (CNY480,000)"),
+                   ("2019–2022", "General Program, National Natural Science Foundation of China (CNY480,000)"),
+                   ("2019–2021", "General Program, Natural Science Foundation of Guangdong Province (CNY200,000)"),
+                   ("2016–2018", "Young Scientists Fund, National Natural Science Foundation of China (CNY170,000)"),
+                   ("2012–2014", "General Research Fund, Research Grants Council of Hong Kong (HKD454,072)"),
+                   ("2014–2019", "Start-Up Grant, Nanyang Technological University (SGD50,000)")]
     f = lambda rows: dated([(y, E(t)) for y, t in rows])
     return f"""<section aria-labelledby="h-ra"><h2 id="h-ra">Research</h2>{f(research)}</section>
 <section aria-labelledby="h-ta"><h2 id="h-ta">Teaching</h2>{f(teaching)}</section>
 <section aria-labelledby="h-ho"><h2 id="h-ho">Honours and fellowships</h2>{f(honours)}</section>
-<section aria-labelledby="h-sa"><h2 id="h-sa">Service</h2>{f(service)}</section>"""
+<section aria-labelledby="h-sa"><h2 id="h-sa">Service</h2>{f(service)}</section>
+<section aria-labelledby="h-gr"><h2 id="h-gr">Research grants</h2>
+<p>Research grants with a sum equivalent to SGD47,176,453.</p>
+<p><strong>Strategic government and industry-sponsored grant</strong></p>{f(grants_gov)}
+<p><strong>Academic research grants</strong></p>{f(grants_acad)}</section>"""
 
 def TALKS_HTML(dated):
     keynotes = [("Dec 2026", "2026 Massey Sustainable Finance Conference, Queenstown, New Zealand", "Sustainable Finance and Beyond: From Investors and Institutions to Real Impact"),
