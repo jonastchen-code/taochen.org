@@ -71,6 +71,7 @@ def TEACHING_HTML(dated):
 EDITORIAL = [("2022–", "Associate Editor, <cite>Financial Management</cite>"),  # FM first (Jonas, 15 Nov 2026)
              ("2025–", "Associate Editor, <cite>The British Accounting Review</cite>"),
              ("2023–", "Associate Editor, <cite>Journal of Business Research</cite>"),
+             ("2026–", "Advisory Editor, <cite>Economics &amp; Politics</cite>"),  # Advisory Editorial Board, Dec 2026
              ("2023–", "Guest Editor, <cite>Pacific-Basin Finance Journal</cite>")]
 
 def SERVICE_HTML(dated):
