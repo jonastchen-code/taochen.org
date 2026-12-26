@@ -129,6 +129,7 @@ footer.site p{margin:0 0 .3rem}
   .stats{grid-template-columns:repeat(2,1fr);gap:.5rem}
   .stat{padding:.6rem .75rem}
   ul.dated li{grid-template-columns:1fr;gap:0}
+  .gap-phone{margin-top:1.65em}  /* one blank line above, phones only */
   .paper{padding:.85rem 0}
   .search input{padding:.65rem .7rem}
   .search input::placeholder{font-size:var(--fs-small)}
