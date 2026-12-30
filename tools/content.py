@@ -177,7 +177,7 @@ def TALKS_HTML(dated):
                 ("2015", "Southwestern University of Finance and Economics; Zhejiang University"),
                 ("2014", "University of New South Wales; Nanyang Technological University; Hong Kong Polytechnic University; The Chinese University of Hong Kong; Xiamen University"),
                 ("2012", "The Chinese University of Hong Kong; The Hong Kong University of Science and Technology")]
-    policy = [("Apr 2026", "Invited speaker, 2026 HKMA–AoF/HKIMR–CEPR Conference on Climate, Capital, and Policy, Hong Kong", "Assessing Ecological Integrity of Avoided Deforestation Projects"),
+    policy = [("Apr 2026", "Invited speaker, 2026 HKMA–AoF/HKIMR–CEPR Conference on Climate, Capital, and Policy, Hong Kong", "Ecological Integrity of Avoided Deforestation Projects in the Green Transition"),
               ("Sep 2025", "Discussant, 20th Central Bank Conference on the Microstructure of Financial Markets, Hong Kong Academy of Finance / HKIMR, Hong Kong", "Patrik Sandås, “Do Smart Limit Orders Powered by Algorithms Encourage Liquidity Provision?”"),
               ("Oct 2024", "Keynote, 10th Indonesian Finance Association International Conference, co-organised with the Indonesia Stock Exchange, Jakarta, Indonesia", "Investment Research in Emerging Capital Markets")]
     policy_roles = [("2016, 2018, 2024", "Visiting Research Fellow, Hong Kong Monetary Authority (HKMA), Hong Kong Institute for Monetary and Financial Research (HKIMR)"),
@@ -248,7 +248,7 @@ NEWS = [("Dec 2026", 'Keynote, 2026 Massey Sustainable Finance Conference, Queen
         ("Dec 2026", 'Co-Chair, Financial Management Association (FMA) Asia/Pacific Conference'),
         ("Oct 2026", 'Became a Fellow of the Asian Bureau of Finance and Economic Research (ABFER)'),
         ("Jun 2026", 'New paper in <cite>Nature Climate Change</cite>: <a href="/research/ecological-integrity-avoided-deforestation-ncc-2026/">“Ecological integrity of avoided deforestation projects”</a>'),
-        ("Apr 2026", 'Invited talk, 2026 HKMA/CEPR Conference on Climate, Capital, and Policy, Hong Kong: “Assessing Ecological Integrity of Avoided Deforestation Projects” <a href="/talks/">(talks)</a>'),
+        ("Apr 2026", 'Invited talk, 2026 HKMA/CEPR Conference on Climate, Capital, and Policy, Hong Kong: “Ecological Integrity of Avoided Deforestation Projects in the Green Transition” <a href="/talks/">(talks)</a>'),
         ("Mar 2026", 'On 8world <cite>Frontline</cite>, on fuel costs for businesses and drivers <a href="/media/">(media)</a>'),
         ("Feb 2026", 'Best Paper Award for Capital Markets, Craigs Investment Partners <a href="/awards/">(awards)</a>'),
         ("Feb 2026", 'Best Paper Award for Investments, Institute of Finance Professionals New Zealand (INFINZ) <a href="/awards/">(awards)</a>'),
