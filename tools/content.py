@@ -154,7 +154,8 @@ def AWARDS_HTML(dated):
 <section aria-labelledby="h-gr"><h2 id="h-gr">Research grants</h2>{f(grants)}</section>"""
 
 def TALKS_HTML(dated):
-    keynotes = [("Dec 2026", "2026 Massey Sustainable Finance Conference, Queenstown, New Zealand", "Sustainable Finance and Beyond: From Investors and Institutions to Real Impact"),
+    keynotes = [("Feb 2027", "1st International Conference on Sustainable Finance, Chennai, India (online)", "Sustainable Finance and Beyond: From Investors and Institutions to Real Impact"),
+                ("Dec 2026", "2026 Massey Sustainable Finance Conference, Queenstown, New Zealand", "Sustainable Finance and Beyond: From Investors and Institutions to Real Impact"),
                 ("Jan 2026", "10th China Accounting and Finance Conference, Hangzhou, China", "Sustainable Finance: ESG and ESG Investing"),
                 ("Dec 2025", "2025 International Conference on Business and Finance, Ho Chi Minh City, Vietnam", "Sustainable Finance: ESG and ESG Investing"),
                 ("Jan 2025", "9th China Accounting and Finance Conference, Wuhan, China", "Generative AI and Mutual Fund Investment"),
