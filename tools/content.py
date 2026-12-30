@@ -154,7 +154,7 @@ def AWARDS_HTML(dated):
 <section aria-labelledby="h-gr"><h2 id="h-gr">Research grants</h2>{f(grants)}</section>"""
 
 def TALKS_HTML(dated):
-    keynotes = [("Feb 2027", "1st International Conference on Sustainable Finance, Chennai, India", "Sustainable Finance and Beyond: From Investors and Institutions to Real Impact"),
+    keynotes = [("Feb 2027", "1st International Conference on Sustainable Finance, Chennai, India", "Does Sustainable Finance Deliver Real Impact? Evidence from Investors, Firms, and Nature"),
                 ("Dec 2026", "2026 Massey Sustainable Finance Conference, Queenstown, New Zealand", "Sustainable Finance and Beyond: From Investors and Institutions to Real Impact"),
                 ("Jan 2026", "10th China Accounting and Finance Conference, Hangzhou, China", "Sustainable Finance: ESG and ESG Investing"),
                 ("Dec 2025", "2025 International Conference on Business and Finance, Ho Chi Minh City, Vietnam", "Sustainable Finance: ESG and ESG Investing"),
@@ -245,7 +245,7 @@ def MEDIA_HTML(dated):
 
 # News box on Home (idea from blogs.ntu.edu.sg/shirleysho, Jonas 15 Nov 2026). Newest first, 3–5 items.
 # (date, html text). Facts taken from the site's own lists (papers, awards, fellowships, keynotes, media).
-NEWS = [("Feb 2027", 'Keynote, 1st International Conference on Sustainable Finance, Chennai, India: “Sustainable Finance and Beyond: From Investors and Institutions to Real Impact” <a href="/talks/">(talks)</a>'),
+NEWS = [("Feb 2027", 'Keynote, 1st International Conference on Sustainable Finance, Chennai, India: “Does Sustainable Finance Deliver Real Impact? Evidence from Investors, Firms, and Nature” <a href="/talks/">(talks)</a>'),
         ("Dec 2026", 'Keynote, 2026 Massey Sustainable Finance Conference, Queenstown, New Zealand: “Sustainable Finance and Beyond: From Investors and Institutions to Real Impact” <a href="/talks/">(talks)</a>'),
         ("Dec 2026", 'Co-Chair, Financial Management Association (FMA) Asia/Pacific Conference'),
         ("Oct 2026", 'Became a Fellow of the Asian Bureau of Finance and Economic Research (ABFER)'),
